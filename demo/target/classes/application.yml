@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+spring:
+  redis:
+    host: 127.0.0.1
+    port: 6379
+
+  ai:
+    dashscope:
+      api-key: sk-03c146cd191c47b4b0216c81a8ee342d
